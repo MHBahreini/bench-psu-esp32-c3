@@ -16,6 +16,6 @@ desktop.ini
 *.swo
 *~
 
-# Local secrets / private test logs (if ever added)
+# Local secrets / private logs
 secrets.h
 *.local
